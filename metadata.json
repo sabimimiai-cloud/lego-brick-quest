@@ -1,0 +1,6 @@
+{
+  "name": "LEGO — Brick Quest",
+  "description": "One pile of bricks. Endless possibilities. A creative building companion that turns your existing physical LEGO bricks into personalised building missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
